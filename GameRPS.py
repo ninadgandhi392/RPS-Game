@@ -1,8 +1,9 @@
 import random
 # 1-Player
 # 2-Computer
-count1 = 0
-count2 = 0
+count1 = 0 # Players win counter
+count2 = 0 # Computer win counter
+count3 = 0 # Tie counter
 
 event = ["rock","paper","scissor"]
 while True:
@@ -34,11 +35,15 @@ while True:
          count1 = count1 + 1
      elif event1 == "scissor" and event2 == "scissor":
           print("Tie")
+          count3 = count3 + 1
      elif event1 == "rock" and event2 == "rock":
           print("Tie")
+          count3 = count3 + 1
      elif event1 == "paper" and event2 == "paper":
-          print("Tie")                                    
+          print("Tie")
+          count3 = count3 + 1                                    
     else:
        break
 print(count1)
-print(count2)        
+print(count2)
+print(count3)        
